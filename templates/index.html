@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Note & Reminder App</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Notes & Reminders</h1>
+            <button id="themeToggle" class="theme-toggle">🌙</button>
+        </header>
+
+        <div class="controls">
+            <button id="showNotes" class="filter-btn active">Notes</button>
+            <button id="showReminders" class="filter-btn">Reminders</button>
+            <button id="showAll" class="filter-btn">All</button>
+        </div>
+
+        <form id="itemForm" class="form">
+            <input type="text" id="title" placeholder="Title" required>
+            <textarea id="content" placeholder="Content" rows="3" required></textarea>
+            <div class="form-row">
+                <select id="type" required>
+                    <option value="note">Note</option>
+                    <option value="reminder">Reminder</option>
+                </select>
+                <select id="priority" required>
+                    <option value="low">Low Priority</option>
+                    <option value="medium">Medium Priority</option>
+                    <option value="high">High Priority</option>
+                </select>
+            </div>
+            <button type="submit">Add Item</button>
+        </form>
+
+        <div id="itemsList" class="items-list"></div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
